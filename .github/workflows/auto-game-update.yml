@@ -24,6 +24,25 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Keep newest 10 game HTML
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re, subprocess
+          rx = re.compile(r"^사격임무_금하선_RTS_v(\d+)\.(\d+)(?:[._](\d+))?(?:[_-].*)?\.html$", re.I)
+          found = []
+          for p in Path(".").glob("사격임무_금하선_RTS_v*.html"):
+              m = rx.match(p.name)
+              if m:
+                  found.append(((int(m.group(1)), int(m.group(2)), int(m.group(3) or 0)), p.name))
+          found.sort()
+          old = [n for _, n in found[:-10]]
+          for n in old:
+              subprocess.run(["git", "rm", "-q", "--", n], check=True)
+          print(f"kept {min(len(found), 10)}, removed {len(old)}")
+          PY
+
       - name: Update update.json from newest HTML
         shell: python
         run: |
@@ -79,14 +98,14 @@ jobs:
       - name: Commit update.json
         shell: bash
         run: |
-          if git diff --quiet -- update.json; then
-            echo "update.json already current"
+          git add update.json
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
             exit 0
           fi
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add update.json
           git commit -m "chore: publish latest game update"
           git push
