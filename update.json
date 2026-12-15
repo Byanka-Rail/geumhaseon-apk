@@ -1,8 +1,8 @@
 {
-  "version": "12.52",
-  "build": 125200,
-  "file": "사격임무_금하선_RTS_v12.52.html",
-  "sha256": "87aaba8f453f7b9a87b64087ace1e7b070037bb343c46dec2c10e41e26cd1702",
-  "notes": "사격임무: 금하선 RTS v12.52",
+  "version": "12.53",
+  "build": 125300,
+  "file": "사격임무_금하선_RTS_v12.53.html",
+  "sha256": "b4c9542e9057e4db0412d21d07fa3b05a639a4f2aaccd230a7d5477f23cef3ec",
+  "notes": "사격임무: 금하선 RTS v12.53",
   "mandatory": false
 }
