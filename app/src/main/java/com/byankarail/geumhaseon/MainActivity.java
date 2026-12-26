@@ -7,14 +7,18 @@ import android.content.ContentValues;
 import android.content.Intent;
 import android.content.SharedPreferences;
 import android.graphics.Color;
+import android.graphics.Insets;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
 import android.os.Environment;
 import android.provider.MediaStore;
+import android.view.View;
 import android.view.Window;
+import android.view.WindowInsets;
 import android.webkit.JavascriptInterface;
 import android.webkit.MimeTypeMap;
+import android.webkit.RenderProcessGoneDetail;
 import android.webkit.ValueCallback;
 import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
@@ -22,6 +26,7 @@ import android.webkit.WebResourceResponse;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
+import android.widget.FrameLayout;
 import android.widget.Toast;
 
 import org.json.JSONObject;
@@ -114,7 +119,7 @@ public class MainActivity extends Activity {
 
     private void setupWebView() {
         webView = new WebView(this);
-        setContentView(webView);
+        setContentView(wrapWithInsets(webView));
 
         WebSettings s = webView.getSettings();
         s.setJavaScriptEnabled(true);
@@ -175,12 +180,70 @@ public class MainActivity extends Activity {
             public void onPageFinished(WebView view, String url) {
                 super.onPageFinished(view, url);
                 injectDownloadBridge();
+                injectAppLayout();
+            }
+
+            /* 다른 앱을 보다 돌아오면 흰 화면만 뜨던 것 — 안드로이드가 뒤에 있던 게임 화면(렌더러)을 메모리에서 내리면
+               WebView 가 빈 채로 남았다. 렌더러가 죽으면 WebView 를 새로 만들어 게임을 다시 연다(저장은 기기에 남아 이어하기). */
+            @Override
+            public boolean onRenderProcessGone(WebView view, RenderProcessGoneDetail detail) {
+                if (view != webView) return true;
+                try { webView.destroy(); } catch (Exception ignored) {}
+                webView = null;
+                setupWebView();
+                loadGame();
+                return true;
             }
         });
     }
 
+    @Override
+    protected void onPause() {
+        super.onPause();
+        if (webView != null) { webView.onPause(); }
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        if (webView != null) {
+            webView.onResume();
+            webView.invalidate();
+        }
+    }
+
+    /* 안드로이드 15 부터 앱이 상태 막대 · 내비게이션 막대 밑까지 그려져 게임 단추가 가렸다.
+       막대 · 카메라 구멍 · 글자판이 가리는 만큼 바깥 틀을 비우고, 비운 자리는 막대 색으로 둔다.
+       게임에는 여백이 0 이라고 알린다(consume) — 게임이 스스로 비우던 자리는 injectAppLayout 이 끈다. */
+    private View wrapWithInsets(View content) {
+        FrameLayout frame = new FrameLayout(this);
+        frame.setBackgroundColor(Color.rgb(6, 7, 10));
+        frame.addView(content, new FrameLayout.LayoutParams(
+                FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));
+        frame.setOnApplyWindowInsetsListener((v, insets) -> {
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+                Insets i = insets.getInsets(WindowInsets.Type.systemBars()
+                        | WindowInsets.Type.displayCutout() | WindowInsets.Type.ime());
+                v.setPadding(i.left, i.top, i.right, i.bottom);
+                return WindowInsets.CONSUMED;
+            }
+            v.setPadding(insets.getSystemWindowInsetLeft(), insets.getSystemWindowInsetTop(),
+                    insets.getSystemWindowInsetRight(), insets.getSystemWindowInsetBottom());
+            return insets.consumeSystemWindowInsets();
+        });
+        return frame;
+    }
+
     private void loadGame() {
         webView.loadUrl("https://geumhaseon.local/game.html");
+    }
+
+    /* 앱이 막대 자리를 직접 비우므로, 게임이 어림으로 비우던 자리를 0 으로 되돌린다(어느 판이든). */
+    private void injectAppLayout() {
+        String css = ":root{--appNavL:0px!important;--appNavR:0px!important}";
+        webView.evaluateJavascript("(function(){if(document.getElementById('appNativeInsets'))return;"
+                + "var s=document.createElement('style');s.id='appNativeInsets';s.textContent='" + css + "';"
+                + "document.head.appendChild(s);})();", null);
     }
 
     private void injectDownloadBridge() {
@@ -283,7 +346,7 @@ public class MainActivity extends Activity {
                     int n;
                     while ((n = in.read(buf)) >= 0) {
                         total += n;
-                        if (total > 30L * 1024L * 1024L) throw new Exception("업데이트 파일이 너무 큽니다.");
+                        if (total > 80L * 1024L * 1024L) throw new Exception("업데이트 파일이 너무 큽니다.");
                         out.write(buf, 0, n);
                     }
                 }
