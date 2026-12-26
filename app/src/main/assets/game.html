@@ -8106,7 +8106,8 @@ html[lang="ko"] #rc-loadout article.lo-gov>p,html[lang="ko"] #rc-loadout article
       </div>
     </div>
     <!-- v13.98 · 웹판에서 앱 받기 (Byanka: «웹버전에 apk 다운받는 버튼이 있어야겠네?») — 139 가 웹이고 공개된 APK 가 있을 때만 켠다 -->
-    <div class="btnrow" id="titleLinks" style="margin-top:8px" hidden>
+    <div class="btnrow" id="titleLinks" style="margin-top:8px">
+      <button type="button" class="btn" id="startRank">리더보드</button><!-- v13.99 · 순위 보러 가기 (Byanka: «또 리더보드랑 연결되는 것도 있어야 할거고») -->
       <button type="button" class="btn" id="startApp" hidden>안드로이드 앱 받기</button>
     </div>
     <details class="splore"><summary>세계관 보기</summary><div class="lore" id="spLore"></div></details>
@@ -10750,6 +10751,8 @@ try{ Object.assign(window.I18N_DICT.en,{"탄중 구분 · 출고 시험":"Projec
 try{ Object.assign(window.I18N_DICT.en,{"#초! 전 인원 엄폐로!":"# s! All hands to cover!"}); Object.assign(window.I18N_DICT.ja,{"#초! 전 인원 엄폐로!":"#秒！全員掩蔽へ！"}); }catch(e){}   /* v7.90 */
 try{ Object.assign(window.I18N_DICT.en,{"그래픽 · 성능":"Graphics · Performance","느린 기기는 여기부터":"Start here on slow devices","빛 · 그림자":"Light · Shadows","효과 · 연출":"Effects · Ambience"}); Object.assign(window.I18N_DICT.ja,{"그래픽 · 성능":"グラフィック · 性能","느린 기기는 여기부터":"遅い端末はまずここ","빛 · 그림자":"光 · 影","효과 · 연출":"エフェクト · 演出"}); }catch(e){}   /* v13.28 · 옵션 정리 — 새 칸 이름 */
 try{ Object.assign(window.I18N_DICT.en,{"전체 저장":"Full save","안드로이드 앱 받기":"Get the Android app","내보내기":"Export","불러오기":"Import"}); Object.assign(window.I18N_DICT.ja,{"전체 저장":"全体セーブ","안드로이드 앱 받기":"Android版アプリ","내보내기":"書き出し","불러오기":"読み込み"}); }catch(e){}   /* v13.98 · 전체 저장 */
+try{ Object.assign(window.I18N_DICT.en,{"리더보드":"Leaderboard","리더보드에 올리기":"Post to leaderboard","리더보드 보기":"View leaderboard","올리는 중":"Posting…","리더보드에 올렸다":"Posted to the leaderboard","이미 올린 결과다":"This result is already posted","올리지 못했다. 인터넷 연결을 확인하고 다시 누른다.":"Could not post. Check your connection and try again.","오늘 저장소 사용량이 다 찼다. 내일 다시 올린다.":"Today's storage quota is used up. Try again tomorrow.","이름을 적는다":"Enter a name","올린 그림과 이름은 누구나 본다. 접속 주소(IP)가 구글 Firebase에 몇 주간 남는다.":"Anyone can see the picture and name. Your IP address stays with Google Firebase for a few weeks."});
+  Object.assign(window.I18N_DICT.ja,{"리더보드":"ランキング","리더보드에 올리기":"ランキングに載せる","리더보드 보기":"ランキングを見る","올리는 중":"送信中","리더보드에 올렸다":"ランキングに載せた","이미 올린 결과다":"この結果はもう載せてある","올리지 못했다. 인터넷 연결을 확인하고 다시 누른다.":"載せられなかった。接続を確かめてもう一度押す。","오늘 저장소 사용량이 다 찼다. 내일 다시 올린다.":"今日の保存容量が一杯だ。明日もう一度載せる。","이름을 적는다":"名前を書く","올린 그림과 이름은 누구나 본다. 접속 주소(IP)가 구글 Firebase에 몇 주간 남는다.":"載せた絵と名前は誰でも見られる。接続元のIPがGoogle Firebaseに数週間残る。"}); }catch(e){}   /* v13.99 · 리더보드 */
 try{ Object.assign(window.I18N_DICT.en,{"주공이 좌 · 중 · 우로 넓게 온다":"Main effort comes on a wide front — left, center, right","주공이 한 길로 길게 파고든다":"Main effort drives in along one route in a deep column","첩보 — 집결지가 좌 · 중 · 우 세 곳으로 벌어져 있다. 정면 전체로 한꺼번에 온다.":"Intel — assembly areas are spread left, center and right. They will come across the whole front at once.","첩보 — 집결지가 한 길을 따라 앞뒤로 길다. 한 곳을 뚫고 들어올 셈이다.":"Intel — the assembly area is stretched deep along one route. They mean to break through at one point.","관측 — 적 주공 선두가 멎었다. 뒤따르던 부대가 앞으로 나선다.":"Observed — the enemy main effort's lead has stopped. The units behind are moving up.","관측 — 적 역습 선두가 멎었다. 뒤따르던 부대가 앞으로 나선다.":"Observed — the enemy counterattack's lead has stopped. The units behind are moving up."}); Object.assign(window.I18N_DICT.ja,{"주공이 좌 · 중 · 우로 넓게 온다":"主攻が左・中・右に広く来る","주공이 한 길로 길게 파고든다":"主攻が一本の道を縦に長く突破してくる","첩보 — 집결지가 좌 · 중 · 우 세 곳으로 벌어져 있다. 정면 전체로 한꺼번에 온다.":"諜報 — 集結地が左・中・右の三か所に広がっている。正面全体に一斉に来る。","첩보 — 집결지가 한 길을 따라 앞뒤로 길다. 한 곳을 뚫고 들어올 셈이다.":"諜報 — 集結地が一本の道に沿って縦に長い。一か所を突破するつもりだ。","관측 — 적 주공 선두가 멎었다. 뒤따르던 부대가 앞으로 나선다.":"観測 — 敵主攻の先頭が止まった。後続の部隊が前に出る。","관측 — 적 역습 선두가 멎었다. 뒤따르던 부대가 앞으로 나선다.":"観測 — 敵逆襲の先頭が止まった。後続の部隊が前に出る。"}); }catch(e){}   /* v13.61 · 주공의 모양 */
 try{ Object.assign(window.I18N_DICT.en,{"좌측 접근로 · 주공":"Left approach · Main effort","좌측 접근로 · 역습":"Left approach · Counterattack","중앙 접근로 · 주공":"Center approach · Main effort","중앙 접근로 · 역습":"Center approach · Counterattack","우측 접근로 · 주공":"Right approach · Main effort","우측 접근로 · 역습":"Right approach · Counterattack"}); Object.assign(window.I18N_DICT.ja,{"좌측 접근로 · 주공":"左の接近路 · 主攻","좌측 접근로 · 역습":"左の接近路 · 逆襲","중앙 접근로 · 주공":"中央の接近路 · 主攻","중앙 접근로 · 역습":"中央の接近路 · 逆襲","우측 접근로 · 주공":"右の接近路 · 主攻","우측 접근로 · 역습":"右の接近路 · 逆襲"}); }catch(e){}   /* v13.61 · 접근로 */
 try{ Object.assign(window.I18N_DICT.en,{"밤 주공 — 제시간에 집결 · 다섯 부대(낮 여덟)":"Night main effort — assembles on time · five units (eight by day)"}); Object.assign(window.I18N_DICT.ja,{"밤 주공 — 제시간에 집결 · 다섯 부대(낮 여덟)":"夜の主攻 — 定刻に集結 · 五個部隊（昼は八個）"}); Object.assign(window.I18N_DICT.en,{"밤 주공 — 어둠 속에서는 포에 눌려도 낮보다 빨리 다시 움직임 ·":"Night main effort — in the dark it moves again sooner than by day even when suppressed ·","조명탄 아래에서는 낮처럼 멈춤":"Under illumination it halts as by day"}); Object.assign(window.I18N_DICT.ja,{"밤 주공 — 어둠 속에서는 포에 눌려도 낮보다 빨리 다시 움직임 ·":"夜の主攻 — 暗闇では砲撃で制圧されても昼より早く再び動く ·","조명탄 아래에서는 낮처럼 멈춤":"照明弾の下では昼と同じく止まる"}); }catch(e){}   /* v13.59 */
@@ -96457,7 +96460,9 @@ R.select=select;   /* 시험·외부 연동용 */
 /* ═══ v0.95 · 판번호와 변경 이력 (Byanka: 「버전명·업데이트 번호·이력이 잘 안 맞는다」) ═══
    여태 RTS 는 화면 어디에도 판번호가 없었다. 파일 이름과 변경내역 문서에만 있어 어긋났다.
    여기가 유일한 출처다 — 머리띠에 찍히고 ☰ 메뉴에서 이력을 편다. */
-const RTS_VER='v13.98';   /* v13.98 · 전체 저장 내보내기 · 불러오기 */
+const RTS_VER='v14.00';   /* v14.00 · 첫 화면 차례 */
+// const RTS_VER='v13.99';   /* v13.99 · 리더보드 잇기 */
+// const RTS_VER='v13.98';   /* v13.98 · 전체 저장 내보내기 · 불러오기 */
 // const RTS_VER='v13.97';   /* v13.97 · 바다 건너기(13.93·95)와 재배열 · 남은 요소 조준(13.94·96)을 합친 판 */
 // const RTS_VER='v13.96';   /* v13.96 · 남은 요소가 모인 데를 겨눈다 */
 // const RTS_VER='v13.95';   /* v13.95 · 섬 건너기 — 두 섬 사이 되풀이 고침 */
@@ -96647,6 +96652,8 @@ const FIRE_CORE_LOG=[
 ];
 window.FIRE_CORE={ver:FIRE_CORE_VER, label:'사격코어 '+FIRE_CORE_VER, log:FIRE_CORE_LOG};
 const RTS_LOG=[
+  {v:'v14.00', t:'**첫 화면 차례를 맞춘다** (Byanka: «이거 순서좀 정렬필요할듯..»). 본편 · 작전 전역 · 빠른 전투 · 외전 묶음을 한데 모으고 그 아래에 튜토리얼, 선 아래에 리더보드(와 앱 받기)를 둔다. 글자만 있던 «외전 · 교재 · 사용자 미션»도 같은 상자 줄로 바꿨다.'},
+  {v:'v13.99', t:'**리더보드와 잇는다** (Byanka: «게임내에서 직접 버튼 누르면 올라가지는건가!?» · «또 리더보드랑 연결되는 것도 있어야 할거고»). 결과 화면의 «리더보드에 올리기»를 누르고 이름을 적으면 이 판의 한 장 요약과 숫자가 바로 올라간다. 첫 화면과 결과 화면의 «리더보드»는 게임 위에 순위를 덮어 연다. 닫으면 보던 화면이 그대로다. 개발자 모드 판과 교보 판은 올리지 않는다.'},
   {v:'v13.98', t:'**전체 저장 내보내기 · 불러오기** (Byanka: «살리면 더 좋지»). 옵션 «정보»에 칸을 더했다. 이어 하던 판 · 지속전 · 작전 전역 · 통계 · 교보 진도 · 옵션을 파일 하나로 내보내고, 새로 깐 앱이나 다른 기기에서 불러온다. 불러오면 그 기기의 기록은 파일의 기록으로 바뀐다. 웹판 첫 화면에는 «안드로이드 앱 받기» 버튼이 생긴다(새 앱이 공개되면 보인다). 저작권 칸의 지형 자료 출처도 채웠다.'},
   {v:'v13.96', t:'**제자리에서 맞은 적도 남은 요소끼리 모인다** (Byanka: «표적중심이 안바뀌면 계속가운데만 쏘고 나머지 요소는 영원히 파괴가 안될거라서 넣은 규칙»). 포격이 1분 넘게 끊기고 제압이 풀리면 보병 · 차량 · 박격포반이 부대 중심으로 걸어 모인다. 참호와 포대는 제자리에 있다. **포격이 이어지는 동안에는 지휘소가 남은 요소를 겨눈다.** 가운데가 깨지고 양 끝이 남으면 지휘소가 요소가 더 많이 모인 쪽을 먼저 겨누고, 그쪽을 다 잡으면 다른 쪽으로 옮긴다. 같은 표적 재사격에도, 조정사격에도 이어진다. 구역 분할 사격은 남은 요소가 있는 구역에만 쏜다. 관측이 본 요소로만 고른다.'},
   {v:'v13.95', t:'**섬 사이를 왔다 갔다 하지 않는다** (Byanka: «왔다갔다해? 그건안되지 고쳐야해»). 섬을 여럿 거쳐 가야 하는 부대가 두 섬 사이를 끝없이 되건너던 것을 고쳤다. 이제 가는 곳까지 건널 물길을 처음부터 끝까지 이어 보고 떠난다. 한 번에 건널 수 있는 거리로는 닿을 수 없는 곳이면 배를 띄우지 않고, 쫓던 적이면 놓고 제 자리로 돌아간다.'},
@@ -105071,11 +105078,12 @@ function resCardDraw(D,img,K){
   txt('gmhwa-fireline.noloo.org',P,H-32,18,K.acc,'600'); txt('Byanka@noloo.org',W-P,H-32,16,K.dim,'400','right');
   /* v8.13 · «같은 씨앗 · 지대 · 승리 · 전선 · 포면 같은 판» 줄 걷음 (Byanka: 「한장 결과표 좌하단의 같은 씨앗 지대...이 문장 삭제」) */ txt('사격임무: 금하선 · 한 장 요약',W-P,H-12,12,K.mute,'400','right');
   return c; }
-function resCardMake(){
-  if(!R.active||!window.G) return; let D; try{ D=recData(); }catch(e){ console.error(e); toast('요약을 못 만들었다.'); return; }
+function resCardMake(use){   /* v13.99 · use(그림,기록) 가 있으면 내려받지 않고 넘긴다 — 리더보드에 올리기 */
+  if(!R.active||!window.G){ if(use) use(null); return; } let D; try{ D=recData(); }catch(e){ console.error(e); toast('요약을 못 만들었다.'); if(use) use(null); return; }
   R.resCap=(($('rc-res-cap')||{}).value||R.resCap||'').trim();
   const ps=$('rc-res-pal'); if(ps) R.resPal=ps.value||''; let K=RES_NAVY; try{ K=resPal(R.resPal||''); }catch(e){ console.error('resPal',e); }   /* v7.44 · 색 — 처음은 지금 디자인 */
-  const go=function(img){ let c; try{ c=resCardDraw(D,img,K); if(K.lut) resLut(c,K.lut); }catch(e){ console.error('resCardDraw',e); toast('요약 그림을 못 그렸다.'); return; }
+  const go=function(img){ let c; try{ c=resCardDraw(D,img,K); if(K.lut) resLut(c,K.lut); }catch(e){ console.error('resCardDraw',e); toast('요약 그림을 못 그렸다.'); if(use) use(null); return; }
+    if(use) return use(c,D);
     const d=new Date(), pad=function(n){ return String(n).padStart(2,'0'); }, name='금하선_요약_'+d.getFullYear()+pad(d.getMonth()+1)+pad(d.getDate())+'-'+pad(d.getHours())+pad(d.getMinutes())+'.png';
     c.toBlob(function(bl){ if(!bl){ toast('요약 이미지를 생성하지 못했다.'); return; } const url=URL.createObjectURL(bl), a=document.createElement('a'); a.href=url; a.download=name; document.body.appendChild(a); a.click(); setTimeout(function(){ try{ URL.revokeObjectURL(url); a.remove(); }catch(e){} },4000); toast('한 장 요약을 내려받는다 — '+name); },'image/png'); };
   const go0=function(){ if(R.resImg){ const im=new Image(); im.onload=function(){ go(im); }; im.onerror=function(){ go(null); }; im.src=R.resImg; } else go(null); };
@@ -105086,6 +105094,53 @@ function resCardMake(){
   HLp.forEach(function(h){ const im=new Image(); im.onload=function(){ h.photo.img=im; done(); }; im.onerror=function(){ done(); }; im.src=h.photo.url; });
 }
 R.resCardDraw=resCardDraw; R.resCardMake=resCardMake;   /* 시험용 */
+/* ═══ v13.99 · 리더보드 잇기 (Byanka: «게임내에서 직접 버튼 누르면 올라가지는건가!?» · «또 리더보드랑 연결되는 것도 있어야 할거고») ═══
+   올리기: 결과 화면에서 «한 장 요약»을 그려 그 그림과 숫자를 리더보드 저장소(Firestore)에 바로 적는다. 칸과 한도는 리더보드 페이지의 저장소 규칙과 같다 — 칸을 바꾸면 양쪽을 같이 고친다.
+   apiKey 는 웹에 드러나도 되는 식별값이다(지키는 것은 저장소 규칙). 누가 올렸는지는 리더보드 페이지와 같은 칸(ghlb_auth)에 둔다 — 웹판은 페이지와 주소가 같아 그 페이지에서 내 기록을 내릴 수 있다.
+   보기: 게임 위에 페이지를 덮어 연다 — 앱의 웹뷰는 새 창을 못 열고, 옮겨 가면 하던 판이 사라진다. 앱에서는 주소가 달라 «내 기록»을 모르므로 페이지가 물으면 알려 준다(그 페이지에만). */
+const RANK=(function(){
+  const URL_='https://gmhwa-fireline.noloo.org/rank', ORG='https://gmhwa-fireline.noloo.org', KEY='AIzaSyCO-0Zs8NK7MmBl4JI6vBTTr6Rw_azlowM', ROOT='projects/geumhaseon-rank/databases/(default)/documents', FS='https://firestore.googleapis.com/v1/';
+  const ls=function(k,v){ try{ if(v===undefined) return JSON.parse(localStorage.getItem('ghlb_'+k)||'null'); localStorage.setItem('ghlb_'+k,JSON.stringify(v)); }catch(e){} return null; };
+  const call=async function(url,opt){ const r=await fetch(url,opt), j=await r.json().catch(function(){ return null; }); if(!r.ok) throw Object.assign(new Error((j&&j.error&&(j.error.status||j.error.message))||String(r.status)),{code:r.status}); return j; };
+  const post=function(url,body,h){ return call(url+'?key='+KEY,{method:'POST',headers:Object.assign({'Content-Type':'application/json'},h),body:body}); };
+  const auth=async function(){ let a=ls('auth'); if(a&&a.exp>Date.now()+60000) return a;
+    if(a&&a.r){ try{ const j=await post('https://securetoken.googleapis.com/v1/token','grant_type=refresh_token&refresh_token='+encodeURIComponent(a.r),{'Content-Type':'application/x-www-form-urlencoded'}); a={uid:j.user_id,t:j.id_token,r:j.refresh_token,exp:Date.now()+j.expires_in*1000}; ls('auth',a); return a; }catch(e){ if(!(e.code>=400&&e.code<500&&e.code!==429)) throw e; } }
+    const j=await post('https://identitytoolkit.googleapis.com/v1/accounts:signUp','{"returnSecureToken":true}'); a={uid:j.localId,t:j.idToken,r:j.refreshToken,exp:Date.now()+j.expiresIn*1000}; ls('auth',a); return a; };
+  const mk=function(w,h){ const c=document.createElement('canvas'); c.width=w; c.height=h; return c; };
+  const blobOf=function(c,type,q){ return new Promise(function(ok){ c.toBlob(ok,type,q); }); };
+  const pack=async function(c,max){ let k=1,q=.86; for(let i=0;i<10;i++){ let z=c; if(k<1){ z=mk(Math.round(c.width*k),Math.round(c.height*k)); z.getContext('2d').drawImage(c,0,0,z.width,z.height); } let b=await blobOf(z,'image/webp',q); if(!b||b.type!=='image/webp') b=await blobOf(z,'image/jpeg',q); if(b&&b.size<max) return b; if(q>.6) q-=.1; else k*=.8; } throw new Error('size'); };
+  const b64=async function(b){ const u=new Uint8Array(await b.arrayBuffer()); let s=''; for(let i=0;i<u.length;i+=32768) s+=String.fromCharCode.apply(null,u.subarray(i,i+32768)); return btoa(s); };
+  /* 작은 그림 — 하이라이트 첫 칸(사탄산포도 + 관측 사진), 없으면 수치 칸. 리더보드 페이지의 thumbOf 와 같다 */
+  const thumb=function(c){ const x=c.getContext('2d'); let sy=0; const top=500, d=x.getImageData(56,top,1,Math.max(1,Math.min(1100,c.height-top))).data, n=d.length/4, dark=function(y){ return d[y*4]+d[y*4+1]+d[y*4+2]<75; };
+    const diff=function(X,Y){ const a=x.getImageData(X,Y,1,1).data, b=x.getImageData(46,Y,1,1).data; return Math.hypot(a[0]-b[0],a[1]-b[1],a[2]-b[2]); };
+    for(let y=2;y<n-200;y++) if(dark(y)&&dark(y+3)&&!dark(y-2)){ let k=0; for(let i=0;i<200;i++) if(dark(y+i)) k++; if(k>150&&diff(270,top+y+4)>=3){ sy=top+y; break; } }
+    const t=mk(450,220), z=t.getContext('2d'); if(sy) z.drawImage(c,54,sy,450,220,0,0,450,220); else z.drawImage(c,36,130,1008,493,0,0,450,220); return t; };
+  const cap=function(v,m){ return Math.max(0,Math.min(m,Math.floor(+v||0))); };
+  const entry=function(D,name){ const g=window.G, sc=g.score||{}, B=g.batteries||[], rs=R.result&&R.result.scenario; let code=''; try{ code=(window.runCodeOf&&g.runCfg&&window.runCodeOf(g.runCfg,g.seed))||g.seed||''; }catch(e){}
+    code=String(code).replace(/\D/g,''); const sum=function(k){ return B.reduce(function(a,b){ return a+(b[k]||0); },0); };
+    return {name:name.slice(0,16),say:'',mode:String(LIFE_MODE_KO[g.__lifeMode]||g.__lifeMode||'-').slice(0,20),land:String((GEO.BIOMES&&GEO.BIOMES[GEO.biome]&&GEO.BIOMES[GEO.biome].ko)||GEO.biomeKo||'').slice(0,20),win:rs?!!rs.win:!!resultWin(),
+      t:cap(Math.round(g.t),8640000),fired:cap(sc.fired,200000),kill:cap(sc.destroyed,5000),neut:cap(sc.neutralized,5000),gun:cap(sum('gunsOK'),200),guns:cap(sum('guns'),200),fires:cap((D.fires||[]).length,50000),code:code.length>24?'':code,edited:false,likes:0}; };
+  const send=async function(c,D,name){ const png=await blobOf(c,'image/png'), h=new Uint8Array(await crypto.subtle.digest('SHA-256',await png.arrayBuffer())), id=Array.from(h.slice(0,16)).map(function(b){ return b.toString(16).padStart(2,'0'); }).join('');
+    const o=entry(D,name), a=await auth(), f={uid:{stringValue:a.uid}}; Object.keys(o).forEach(function(k){ const v=o[k]; f[k]=typeof v==='boolean'?{booleanValue:v}:typeof v==='number'?{integerValue:String(v)}:{stringValue:v}; });
+    const im=await b64(await pack(c,450000)), th=await b64(await pack(thumb(c),50000)), nm=function(q){ return ROOT+'/'+q+'/'+id; }, no={exists:false};
+    await post(FS+ROOT+':commit',JSON.stringify({writes:[{update:{name:nm('entries'),fields:f},updateTransforms:[{fieldPath:'at',setToServerValue:'REQUEST_TIME'}],currentDocument:no},{update:{name:nm('cards'),fields:{img:{bytesValue:im}}},currentDocument:no},{update:{name:nm('thumbs'),fields:{img:{bytesValue:th}}},currentDocument:no}]}),{Authorization:'Bearer '+a.t}); };
+  const layer=function(html,id){ const old=$(id); if(old) old.remove(); const o=document.createElement('section'); o.id=id; o.setAttribute('role','dialog'); o.setAttribute('aria-modal','true'); o.setAttribute('aria-label','리더보드'); o.innerHTML=html; document.body.appendChild(o);
+    o.addEventListener('keydown',function(e){ e.stopPropagation(); if(e.key==='Escape') o.remove(); }); o.addEventListener('click',function(e){ if(e.target===o||(e.target.closest&&e.target.closest('[data-rankx]'))) o.remove(); }); return o; };
+  const open=function(){ layer('<div class="rk-h"><b>리더보드</b><button type="button" data-rankx aria-label="닫기">×</button></div><iframe title="리더보드" src="'+URL_+'#main" allow="clipboard-write"></iframe>','rk-view').querySelector('button').focus(); };
+  const ask=function(){ if(!R.result||!window.G) return; const o=layer('<article><h3>리더보드에 올리기</h3><input type="text" maxlength="16" autocomplete="nickname" aria-label="이름" placeholder="이름"><p class="rk-m" role="status" hidden></p><button type="button" class="rk-go">리더보드에 올리기</button><button type="button" data-rankx>닫기</button><p class="dim">올린 그림과 이름은 누구나 본다. 접속 주소(IP)가 구글 Firebase에 몇 주간 남는다.</p></article>','rk-up');
+    const i=o.querySelector('input'), go=o.querySelector('.rk-go'), m=o.querySelector('.rk-m'), say=function(t){ m.textContent=t; m.hidden=false; }; i.value=ls('name')||''; i.focus();
+    const done=function(t){ say(t); i.hidden=true; go.disabled=false; go.textContent='리더보드 보기'; go.onclick=function(){ o.remove(); open(); }; };
+    const run=function(){ const n=i.value.trim(); if(!n){ say('이름을 적는다'); i.focus(); return; } ls('name',n); go.disabled=true; go.textContent='올리는 중'; m.hidden=true;
+      resCardMake(async function(c,D){ try{ if(!c) throw new Error('card'); await send(c,D,n); done('리더보드에 올렸다'); }
+        catch(e){ console.error('rank',e); if(e.code===409) return done('이미 올린 결과다'); go.disabled=false; go.textContent='리더보드에 올리기'; say(e.code===429?'오늘 저장소 사용량이 다 찼다. 내일 다시 올린다.':'올리지 못했다. 인터넷 연결을 확인하고 다시 누른다.'); } }); };
+    go.onclick=run; i.addEventListener('keydown',function(e){ if(e.key==='Enter'&&!e.isComposing&&!go.disabled) go.click(); }); };
+  window.addEventListener('message',function(e){ if(e.origin!==ORG||!e.data||e.data.ghlb!=='auth?') return; const v=$('rk-view'), f=v&&v.querySelector('iframe'); if(f&&e.source===f.contentWindow) e.source.postMessage({ghlb:'auth',auth:ls('auth'),name:ls('name')},ORG); });
+  { const st=document.createElement('style'); st.textContent='#rk-view,#rk-up{position:fixed;inset:0;z-index:90010;background:var(--bg);color:var(--paper);font:14px/1.6 var(--ui,sans-serif)}#rk-view{display:flex;flex-direction:column;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}#rk-view .rk-h{display:flex;align-items:center;gap:8px;padding:0 6px 0 16px;background:var(--panel2);border-bottom:1px solid var(--steel)}#rk-view .rk-h b{flex:1}#rk-view .rk-h button{width:48px;min-height:46px;background:none;border:0;color:var(--paper);font-size:22px;line-height:1;cursor:pointer}#rk-view iframe{flex:1;width:100%;min-height:0;border:0;background:var(--bg)}'
+    +'#rk-up{background:rgba(0,0,0,.66);display:flex;overflow:auto;padding:16px}#rk-up article{width:100%;max-width:400px;margin:auto;padding:18px;background:var(--panel);border:1px solid var(--steel-light);border-radius:8px}#rk-up h3{margin:0 0 12px;font-size:16px}#rk-up input{display:block;box-sizing:border-box;width:100%;height:46px;margin:0 0 10px;padding:0 12px;font-size:16px;color:var(--paper);background:var(--bg);border:1px solid var(--steel-light);border-radius:6px}#rk-up [hidden]{display:none}#rk-up .rk-m{margin:0 0 10px;font-weight:700}#rk-up button{display:block;width:100%;min-height:46px;margin-top:8px;color:var(--paper);background:var(--panel2);border:1px solid var(--steel-light);border-radius:6px;font:inherit;cursor:pointer}#rk-up .rk-go{background:var(--amber);color:var(--panel);border-color:var(--amber);font-weight:700}#rk-up button:disabled{opacity:.5}#rk-up .dim{margin:12px 0 0;font-size:12px;color:var(--paper-dim)}'; document.head.appendChild(st); }
+  const b=$('startRank'); if(b) b.onclick=open;
+  return {open:open,ask:ask,entry:entry};
+})();
+R.RANK=RANK;   /* 시험용 */
 R.resPal=R.resPal||''; R.resPalOf=resPal; R.resLut=resLut;   /* v7.44 · 시험용 — 한 장 요약의 색 */
 function exportRecord(kind){
   if(!R.active||!window.G) return;
@@ -105411,6 +105466,7 @@ function showResult(){if(!R.result)return;$('rc-result')?.remove();const sc=G.sc
     +sec('tuse','시간 쓰임 — 포대가 판 시간을 어디에 썼나',(function(){ try{ return timeUseHtml(G); }catch(e){ return ''; } })())   /* v12.01 */
     +sec('rp','효력사 다시보기',rpH,rpRows.length)
     +sec('card','한 장 요약',resCardUi())
+    +'<div class="rc-res-grp"><h4>리더보드</h4><div class="result-actions">'+((G.devRun||(window.DRILL&&window.DRILL.on))?'':'<button data-result="rankup">리더보드에 올리기</button>')+'<button data-result="rank">리더보드 보기</button></div></div>'   /* v13.99 */
     +'<div class="rc-res-grp"><h4>내보내기</h4><div class="result-actions"><button data-result="export">결과 포함 저장</button><button data-result="rec">전투 기록 · HTML</button><button data-result="rectxt">전투 기록 · TXT</button></div></div>'
     +'<div class="rc-res-grp"><h4>다음</h4><div class="result-actions"><button data-result="review">지도 · 사격 기록 확인</button><button data-result="retry">같은 임무 재도전</button>'+(G.scenario?'<button data-result="next">전역 · 다음 임무</button>':'')+'</div></div>'
     /* v10.38 · 맨 아래 큰 «메인 메뉴로 돌아가기» (Byanka: «결과화면 맨 아래는 메인메뉴로 돌아가기가 크게 있어야지») — (v10.37 까지) «다음» 묶음 끝의 작은 «메인 화면» 단추 */
@@ -105418,7 +105474,7 @@ function showResult(){if(!R.result)return;$('rc-result')?.remove();const sc=G.sc
     +'</article></section>');
   $('rc-result').onclick=e=>{const k=e.target.closest('[data-result]')?.dataset.result;if(!k)return;
     if(k.indexOf('rp:')===0){ const no=+k.slice(3), box=$('rc-result'); try{ if(box) box.style.display='none'; if(!(window.OPVIEW&&window.OPVIEW.rpOpen&&window.OPVIEW.rpOpen(no,function(){ const bx=$('rc-result'); if(bx) bx.style.display=''; }))){ if(box) box.style.display=''; toast('그 효력사를 다시 볼 눈이 없다'); } }catch(err){ console.error('rp open',err); if(box) box.style.display=''; } return; }   /* v10.34 · 판 뒤 다시보기 */
-    if(k==='review'){$('rc-result').remove();document.body.classList.add('rc-sheet');selected=null;shownEvent=null;render();}if(k==='main')goLobby();if(k==='retry'){const id=G.scenario?.id,seed=G.seed;goLobby();if(id)U.showBrief(id);else{__api.start(false,seed);U.showOpening();}}if(k==='next'){goLobby();U.showCampaign();}if(k==='export')exportRun();if(k==='rec')exportRecord('html');if(k==='rectxt')exportRecord('txt');if(k==='card')resCardMake();if(k==='imgpick'){const f=$('rc-res-imgfile');if(f)f.click();}if(k==='imgdel'){R.resImg=null;resCardSync();}};
+    if(k==='review'){$('rc-result').remove();document.body.classList.add('rc-sheet');selected=null;shownEvent=null;render();}if(k==='main')goLobby();if(k==='retry'){const id=G.scenario?.id,seed=G.seed;goLobby();if(id)U.showBrief(id);else{__api.start(false,seed);U.showOpening();}}if(k==='next'){goLobby();U.showCampaign();}if(k==='export')exportRun();if(k==='rec')exportRecord('html');if(k==='rectxt')exportRecord('txt');if(k==='card')resCardMake();if(k==='rankup')RANK.ask();if(k==='rank')RANK.open();if(k==='imgpick'){const f=$('rc-res-imgfile');if(f)f.click();}if(k==='imgdel'){R.resImg=null;resCardSync();}};
   try{resCardBind();}catch(e){console.error('resCard',e);}}
 /* (v10.33 까지) 결과 화면 — 쓰지 않는다 */
 function showResult0(){if(!R.result)return;$('rc-result')?.remove();const sc=G.score||{},r=R.result.scenario,b=G.batteries;document.body.insertAdjacentHTML('beforeend','<section id="rc-result"><article><p class="dim">사격임무: 금하선 · 전투 결과 · '+esc(UNIT.name()+' «'+UNIT.nick()+'»')+'</p><h1>'+esc(resultWin()?'승리':'패배')+'</h1><p>'+esc(R.result.reason)+'</p>'+(r?'<p>'+esc(r.ko)+' · 목표 점수 '+r.points+' / '+r.maxPoints+'</p>':'')+((G.fpf&&G.fpf.score&&window.GROUND&&GROUND.fpfScoreLine)?'<p class="dim">'+esc(GROUND.fpfScoreLine(G.fpf.score))+'</p>':'')/* v3.36 · 최후방어 점수 */+((G.xing&&G.xing.score&&window.GROUND&&GROUND.xingScoreLine)?'<p class="dim">'+esc(GROUND.xingScoreLine(G.xing.score))+'</p>':'')/* v3.41 · 도하 · 상륙 점수 */+((G.guer&&G.guer.score&&window.GROUND&&GROUND.guerScoreLine)?'<p class="dim">'+esc(GROUND.guerScoreLine(G.guer.score))+'</p>':'')/* v3.49 · 게릴라전 점수 */+dfxResultHtml()/* v8.31 · 무계산 사격 */+'<div class="result-grid">'+[['경과 시간',C.clock(G.t)],['소모 탄약',(sc.fired||0)+'발'],['격멸',(sc.destroyed||0)],['무력화',(sc.neutralized||0)],['가용 포',b.reduce((s,x)=>s+x.gunsOK,0)+' / '+b.reduce((s,x)=>s+x.guns,0)+'문'],['사격 기록',(G.fireBook||[]).length+'건']].map(([k,v])=>'<div><small>'+k+'</small><b>'+esc(v)+'</b></div>').join('')+'</div>'+(r?.objectives?'<h3>목표별 결과</h3>'+r.objectives.map(o=>'<p>'+ (o.ok?'✓ ':'— ')+esc(o.ko)+'</p>').join(''):'')+rewardNewHtml(r)+resCardUi()+'<div class="result-actions"><button data-result="review">지도·사격 기록 확인</button><button data-result="retry">같은 임무 재도전</button>'+(G.scenario?'<button data-result="next">전역 · 다음 임무</button>':'')+'<button data-result="main">메인 화면</button><button data-result="export">결과 포함 저장</button><button data-result="rec">전투 기록 · HTML</button><button data-result="rectxt">전투 기록 · TXT</button></div></article></section>');$('rc-result').onclick=e=>{const k=e.target.closest('[data-result]')?.dataset.result;if(k==='review'){$('rc-result').remove();document.body.classList.add('rc-sheet');selected=null;shownEvent=null;render();}if(k==='main')goLobby();if(k==='retry'){const id=G.scenario?.id,seed=G.seed;goLobby();if(id)U.showBrief(id);else{__api.start(false,seed);U.showOpening();}}if(k==='next'){goLobby();U.showCampaign();}if(k==='export')exportRun();if(k==='rec')exportRecord('html');if(k==='rectxt')exportRecord('txt');if(k==='card')resCardMake();if(k==='imgpick'){const f=$('rc-res-imgfile');if(f)f.click();}if(k==='imgdel'){R.resImg=null;resCardSync();}};try{resCardBind();}catch(e){console.error('resCard',e);}}
@@ -122516,10 +122572,20 @@ window.SKINFX=(function(){
 <style>
 /* v11.19 · 시작 화면 줄이기 (Byanka: «처음에 선택지가 너무 많으면 당황스러워 그래서 메인메뉴도 간단하게 줄이고») */
 #splash .sp-main{display:flex;flex-direction:column;gap:8px;margin-top:10px}
-#splash .sp-main .btnrow{margin-top:0}
+#splash .sp-main .btnrow{margin-top:0;row-gap:8px!important}
 #splash .sp-main .btnrow>.btn{flex:1 1 100%;min-height:46px;font-size:15px}
-#splash .sp-more{margin-top:4px}
-#splash .sp-more>summary{cursor:pointer;padding:8px 2px;font-size:13px;opacity:.8;list-style:none}
+/* v14.00 · 외전 묶음도 곁의 단추와 같은 상자 줄로 (Byanka: «이거 순서좀 정렬필요할듯..») — 글자만 있는 줄이 상자 사이에 끼어 있었다. (v13.99 까지) padding:8px 2px;font-size:13px;opacity:.8 */
+#splash .sp-more{margin-top:0}
+#splash .sp-more>summary{cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:46px;box-sizing:border-box;padding:10px 12px;border:1px solid var(--steel);border-radius:2px;font-weight:600;font-size:15px;list-style:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+html[data-main="2"] #splash .sp-more>summary{border-color:var(--ms-rule);border-radius:1px;color:var(--ms-ink);font:600 14px/1.35 var(--ms-doc)}
+html[data-main="2"] #splash .sp-more>summary:hover{background:rgba(28,26,21,.045);border-color:var(--ms-ink)}
+#splash .sp-more[open]>.sp-more-grid{margin-top:7px}
+/* 게임 밖으로 나가는 줄 — 선 하나로 가른다. «빠른 전투» 고르는 화면에서는 숨긴다 */
+#splash #titleLinks{display:flex;flex-direction:row;flex-wrap:nowrap;gap:7px;margin-top:14px!important;padding-top:14px;border-top:1px solid var(--steel)}
+#splash #titleLinks>.btn{flex:1 1 0;min-width:0;min-height:46px;font-size:15px}
+html[data-main="2"] #splash #titleLinks{border-top-color:var(--ms-rule)}
+#splash.sp-q #titleLinks{display:none}
+#splash #spMain .btn,#splash #titleLinks .btn{margin-top:0!important}   /* 폰에서만 단추 위 6px 가 더 붙어 줄 사이가 들쭉날쭉했다 */
 #splash .sp-more>summary::-webkit-details-marker{display:none}
 #splash .sp-more>summary::after{content:' ▸'}
 #splash .sp-more[open]>summary::after{content:' ▾'}
@@ -122686,11 +122752,11 @@ html[data-density="dense"] .foe>summary{min-height:44px;padding:5px 10px}
     if(resumeRow) main.appendChild(resumeRow);
     main.appendChild(row(camp));
     const qb=document.createElement('button'); qb.id='startQuick'; qb.className='btn'; qb.textContent='빠른 전투'; main.appendChild(row(qb));
-    main.appendChild(row(tut));
     const more=document.createElement('details'); more.className='sp-more'; more.id='spMore'; more.innerHTML='<summary>외전 · 교재 · 사용자 미션</summary>';   /* v12.13 · 안에 든 것을 이름에 드러낸다 (시작 메뉴 디자인 검토) */ 
     const grid=document.createElement('div'); grid.className='sp-more-grid';
     ['startSpec','startMan','startMisMake','startMisLoad','startTest','startDex'].forEach(function(id){ const b=$(id); if(b) grid.appendChild(b); });   /* v11.91 · 무기 도감 */
     more.appendChild(grid); main.appendChild(more);
+    main.appendChild(row(tut));   /* v14.00 · 하는 것(본편 · 작전 전역 · 빠른 전투 · 외전 묶음) → 배우기(튜토리얼) → 게임 밖(titleLinks) 차례 (Byanka: «이거 순서좀 정렬필요할듯..») · (v13.99 까지) 튜토리얼이 외전 묶음 위 */
     /* 비게 된 줄 · 묶음 이름표(1 임무 · 2 빠른 전투 · 3 익히기)를 걷는다 */
     sp.querySelectorAll('.btnrow').forEach(function(r){ if(r!==resumeRow&&!r.querySelector('button')) r.remove(); });
     sp.querySelectorAll('.ms-glabel').forEach(function(l){ l.remove(); });
