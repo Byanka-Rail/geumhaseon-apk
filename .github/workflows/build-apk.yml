@@ -2,14 +2,11 @@ name: Build Android APK
 
 on:
   workflow_dispatch:
-  push:
-    branches: [ main ]
-    paths:
-      - 'app/**'
-      - 'build.gradle'
-      - 'settings.gradle'
-      - 'gradle.properties'
-      - '.github/workflows/build-apk.yml'
+
+# 서명 키는 저장소에 없다 — Settings › Secrets › Actions 의 GEUMHA_KEYSTORE_B64(키 파일을 base64 로) · GEUMHA_KEYSTORE_PASSWORD 를 쓴다.
+# 손으로 돌릴 때만 만들고, 공개(릴리스)는 하지 않는다.
+permissions:
+  contents: read
 
 jobs:
   build:
@@ -37,11 +34,18 @@ jobs:
         with:
           gradle-version: '8.9'
 
-      - name: Build debug APK
-        run: gradle assembleDebug --stacktrace
+      - name: Build release APK
+        env:
+          KEYSTORE_B64: ${{ secrets.GEUMHA_KEYSTORE_B64 }}
+          GEUMHA_KEYSTORE_PASSWORD: ${{ secrets.GEUMHA_KEYSTORE_PASSWORD }}
+        run: |
+          test -n "$KEYSTORE_B64" || { echo "서명 키가 등록되지 않았습니다."; exit 1; }
+          export GEUMHA_KEYSTORE="$RUNNER_TEMP/release.p12"
+          echo "$KEYSTORE_B64" | base64 -d > "$GEUMHA_KEYSTORE"
+          gradle assembleRelease --stacktrace
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: GEUMHASEON_APK
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: app/build/outputs/apk/release/app-release.apk

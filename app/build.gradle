@@ -10,28 +10,28 @@ android {
         applicationId 'com.byankarail.geumhaseon'
         minSdk 26
         targetSdk 35
-        versionCode 2
-        versionName '1.0.1'
+        versionCode 3
+        versionName '1.1.0'
     }
 
-    // 개인 설치용 고정 서명 키 — 빌드할 때마다 키가 바뀌면 덮어쓰기 설치가 막힌다.
-    // Play Store 배포용 키로 쓰지 말 것.
+    // 배포용 서명 키 — 키와 비밀번호는 저장소에 두지 않는다. 빌드할 때 환경 변수로만 건넨다.
+    // GEUMHA_KEYSTORE(키 파일 경로) · GEUMHA_KEYSTORE_PASSWORD
+    def keyFile = System.getenv('GEUMHA_KEYSTORE')
     signingConfigs {
-        sideload {
-            storeFile file('geumhaseon-sideload.keystore')
-            storePassword 'geumhaseon'
-            keyAlias 'geumhaseon'
-            keyPassword 'geumhaseon'
+        if (keyFile) {
+            release {
+                storeFile file(keyFile)
+                storePassword System.getenv('GEUMHA_KEYSTORE_PASSWORD')
+                keyAlias 'geumhaseon'
+                keyPassword System.getenv('GEUMHA_KEYSTORE_PASSWORD')
+            }
         }
     }
 
     buildTypes {
-        debug {
-            signingConfig signingConfigs.sideload
-        }
         release {
             minifyEnabled false
-            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            if (keyFile) signingConfig signingConfigs.release
         }
     }
 
