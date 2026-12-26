@@ -10,8 +10,8 @@ android {
         applicationId 'com.byankarail.geumhaseon'
         minSdk 26
         targetSdk 35
-        versionCode 3
-        versionName '1.1.0'
+        versionCode 4
+        versionName '1.1.1'
     }
 
     // 배포용 서명 키 — 키와 비밀번호는 저장소에 두지 않는다. 빌드할 때 환경 변수로만 건넨다.
