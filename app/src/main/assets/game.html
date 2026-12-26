@@ -8106,7 +8106,7 @@ html[lang="ko"] #rc-loadout article.lo-gov>p,html[lang="ko"] #rc-loadout article
       </div>
     </div>
     <!-- v13.98 · 웹판에서 앱 받기 (Byanka: «웹버전에 apk 다운받는 버튼이 있어야겠네?») — 139 가 웹이고 공개된 APK 가 있을 때만 켠다 -->
-    <div class="btnrow" id="titleLinks" style="margin-top:8px">
+    <div class="btnrow" id="titleLinks" style="margin-top:8px" hidden><!-- v14.04 · 앱 받기가 켜질 때만 나오는 줄. 리더보드는 179 가 «기록 · 보상» 묶음으로 옮긴다 -->
       <button type="button" class="btn" id="startRank">리더보드</button><!-- v13.99 · 순위 보러 가기 (Byanka: «또 리더보드랑 연결되는 것도 있어야 할거고») -->
       <button type="button" class="btn" id="startApp" hidden>안드로이드 앱 받기</button>
     </div>
@@ -10752,7 +10752,7 @@ try{ Object.assign(window.I18N_DICT.en,{"#초! 전 인원 엄폐로!":"# s! All 
 try{ Object.assign(window.I18N_DICT.en,{"그래픽 · 성능":"Graphics · Performance","느린 기기는 여기부터":"Start here on slow devices","빛 · 그림자":"Light · Shadows","효과 · 연출":"Effects · Ambience"}); Object.assign(window.I18N_DICT.ja,{"그래픽 · 성능":"グラフィック · 性能","느린 기기는 여기부터":"遅い端末はまずここ","빛 · 그림자":"光 · 影","효과 · 연출":"エフェクト · 演出"}); }catch(e){}   /* v13.28 · 옵션 정리 — 새 칸 이름 */
 try{ Object.assign(window.I18N_DICT.en,{"전체 저장":"Full save","안드로이드 앱 받기":"Get the Android app","내보내기":"Export","불러오기":"Import"}); Object.assign(window.I18N_DICT.ja,{"전체 저장":"全体セーブ","안드로이드 앱 받기":"Android版アプリ","내보내기":"書き出し","불러오기":"読み込み"}); }catch(e){}   /* v13.98 · 전체 저장 */
 try{ Object.assign(window.I18N_DICT.en,{"리더보드":"Leaderboard","리더보드에 올리기":"Post to leaderboard","리더보드 보기":"View leaderboard","올리는 중":"Posting…","리더보드에 올렸다":"Posted to the leaderboard","이미 올린 결과다":"This result is already posted","올리지 못했다. 인터넷 연결을 확인하고 다시 누른다.":"Could not post. Check your connection and try again.","오늘 저장소 사용량이 다 찼다. 내일 다시 올린다.":"Today's storage quota is used up. Try again tomorrow.","이름을 적는다":"Enter a name","올린 그림과 이름은 누구나 본다. 접속 주소(IP)가 구글 Firebase에 몇 주간 남는다.":"Anyone can see the picture and name. Your IP address stays with Google Firebase for a few weeks."});
-  Object.assign(window.I18N_DICT.en,{"이야기":"Story","전투":"Battle","배우기":"Learn","본편 · 외전":"Main · Side stories","금하선 전역":"Geumha Line Campaign","금하선 전역 — 10일":"Geumha Line Campaign — 10 days","금하선 전역 · 빠른 전투 · 사용자 미션":"Campaign · Quick battle · User missions","튜토리얼 · 교재":"Tutorial · Manual"}); Object.assign(window.I18N_DICT.ja,{"이야기":"物語","전투":"戦闘","배우기":"学ぶ","본편 · 외전":"本編 · 外伝","금하선 전역":"クムハ線戦役","금하선 전역 — 10일":"クムハ線戦役 — 10日","금하선 전역 · 빠른 전투 · 사용자 미션":"戦役 · クイックバトル · ユーザー任務","튜토리얼 · 교재":"チュートリアル · 教本"});   /* v14.01 · 첫 화면 묶음 */
+  Object.assign(window.I18N_DICT.en,{"기록 · 보상":"Records · Rewards","리더보드 · 전표 상점 · 사용자 미션":"Ranks · Shop · Missions","미션 만들기":"Create mission","미션 불러오기":"Load mission","전표 상점":"Token shop","이야기":"Story","전투":"Battle","배우기":"Learn","본편 · 특별 시나리오 · 역사 전장":"Main · Special · Historical","역사 전장":"Historical battlefields","본편 · 외전":"Main · Side stories","금하선 전역":"Geumha Line Campaign","금하선 전역 — 10일":"Geumha Line Campaign — 10 days","빠른 전투 · 금하선 전역":"Quick battle · Campaign","튜토리얼 · 교재":"Tutorial · Manual"}); Object.assign(window.I18N_DICT.ja,{"기록 · 보상":"記録 · 報酬","리더보드 · 전표 상점 · 사용자 미션":"ランキング · ショップ · 任務","미션 만들기":"任務を作る","미션 불러오기":"任務を読み込む","전표 상점":"伝票ショップ","이야기":"物語","전투":"戦闘","배우기":"学ぶ","본편 · 특별 시나리오 · 역사 전장":"本編 · 特別 · 歴史戦場","역사 전장":"歴史戦場","본편 · 외전":"本編 · 外伝","금하선 전역":"クムハ線戦役","금하선 전역 — 10일":"クムハ線戦役 — 10日","빠른 전투 · 금하선 전역":"クイックバトル · 戦役","튜토리얼 · 교재":"チュートリアル · 教本"});   /* v14.01 · 첫 화면 묶음 */
   Object.assign(window.I18N_DICT.ja,{"리더보드":"ランキング","리더보드에 올리기":"ランキングに載せる","리더보드 보기":"ランキングを見る","올리는 중":"送信中","리더보드에 올렸다":"ランキングに載せた","이미 올린 결과다":"この結果はもう載せてある","올리지 못했다. 인터넷 연결을 확인하고 다시 누른다.":"載せられなかった。接続を確かめてもう一度押す。","오늘 저장소 사용량이 다 찼다. 내일 다시 올린다.":"今日の保存容量が一杯だ。明日もう一度載せる。","이름을 적는다":"名前を書く","올린 그림과 이름은 누구나 본다. 접속 주소(IP)가 구글 Firebase에 몇 주간 남는다.":"載せた絵と名前は誰でも見られる。接続元のIPがGoogle Firebaseに数週間残る。"}); }catch(e){}   /* v13.99 · 리더보드 */
 try{ Object.assign(window.I18N_DICT.en,{"주공이 좌 · 중 · 우로 넓게 온다":"Main effort comes on a wide front — left, center, right","주공이 한 길로 길게 파고든다":"Main effort drives in along one route in a deep column","첩보 — 집결지가 좌 · 중 · 우 세 곳으로 벌어져 있다. 정면 전체로 한꺼번에 온다.":"Intel — assembly areas are spread left, center and right. They will come across the whole front at once.","첩보 — 집결지가 한 길을 따라 앞뒤로 길다. 한 곳을 뚫고 들어올 셈이다.":"Intel — the assembly area is stretched deep along one route. They mean to break through at one point.","관측 — 적 주공 선두가 멎었다. 뒤따르던 부대가 앞으로 나선다.":"Observed — the enemy main effort's lead has stopped. The units behind are moving up.","관측 — 적 역습 선두가 멎었다. 뒤따르던 부대가 앞으로 나선다.":"Observed — the enemy counterattack's lead has stopped. The units behind are moving up."}); Object.assign(window.I18N_DICT.ja,{"주공이 좌 · 중 · 우로 넓게 온다":"主攻が左・中・右に広く来る","주공이 한 길로 길게 파고든다":"主攻が一本の道を縦に長く突破してくる","첩보 — 집결지가 좌 · 중 · 우 세 곳으로 벌어져 있다. 정면 전체로 한꺼번에 온다.":"諜報 — 集結地が左・中・右の三か所に広がっている。正面全体に一斉に来る。","첩보 — 집결지가 한 길을 따라 앞뒤로 길다. 한 곳을 뚫고 들어올 셈이다.":"諜報 — 集結地が一本の道に沿って縦に長い。一か所を突破するつもりだ。","관측 — 적 주공 선두가 멎었다. 뒤따르던 부대가 앞으로 나선다.":"観測 — 敵主攻の先頭が止まった。後続の部隊が前に出る。","관측 — 적 역습 선두가 멎었다. 뒤따르던 부대가 앞으로 나선다.":"観測 — 敵逆襲の先頭が止まった。後続の部隊が前に出る。"}); }catch(e){}   /* v13.61 · 주공의 모양 */
 try{ Object.assign(window.I18N_DICT.en,{"좌측 접근로 · 주공":"Left approach · Main effort","좌측 접근로 · 역습":"Left approach · Counterattack","중앙 접근로 · 주공":"Center approach · Main effort","중앙 접근로 · 역습":"Center approach · Counterattack","우측 접근로 · 주공":"Right approach · Main effort","우측 접근로 · 역습":"Right approach · Counterattack"}); Object.assign(window.I18N_DICT.ja,{"좌측 접근로 · 주공":"左の接近路 · 主攻","좌측 접근로 · 역습":"左の接近路 · 逆襲","중앙 접근로 · 주공":"中央の接近路 · 主攻","중앙 접근로 · 역습":"中央の接近路 · 逆襲","우측 접근로 · 주공":"右の接近路 · 主攻","우측 접근로 · 역습":"右の接近路 · 逆襲"}); }catch(e){}   /* v13.61 · 접근로 */
@@ -96461,7 +96461,12 @@ R.select=select;   /* 시험·외부 연동용 */
 /* ═══ v0.95 · 판번호와 변경 이력 (Byanka: 「버전명·업데이트 번호·이력이 잘 안 맞는다」) ═══
    여태 RTS 는 화면 어디에도 판번호가 없었다. 파일 이름과 변경내역 문서에만 있어 어긋났다.
    여기가 유일한 출처다 — 머리띠에 찍히고 ☰ 메뉴에서 이력을 편다. */
-const RTS_VER='v14.03';   /* v14.03 · 첫 화면 단추 = 디자인 강조색 */
+const RTS_VER='v14.08';   /* v14.08 · 첫 화면 이야기 한 줄씩 */
+// const RTS_VER='v14.07';   /* v14.07 · 첫 화면 전투 두 줄 크게 */
+// const RTS_VER='v14.06';   /* v14.06 · 첫 화면 단추 = 먹 + 강조 띠 */
+// const RTS_VER='v14.05';   /* v14.05 · 첫 화면 묶음 위계 */
+// const RTS_VER='v14.04';   /* v14.04 · 기록 · 보상 묶음 */
+// const RTS_VER='v14.03';   /* v14.03 · 첫 화면 단추 = 디자인 강조색 */
 // const RTS_VER='v14.02';   /* v14.02 · 첫 화면 색칠 */
 // const RTS_VER='v14.01';   /* v14.01 · 첫 화면 묶음 */
 // const RTS_VER='v14.00';   /* v14.00 · 첫 화면 차례 */
@@ -96656,6 +96661,11 @@ const FIRE_CORE_LOG=[
 ];
 window.FIRE_CORE={ver:FIRE_CORE_VER, label:'사격코어 '+FIRE_CORE_VER, log:FIRE_CORE_LOG};
 const RTS_LOG=[
+  {v:'v14.08', t:'**첫 화면 «이야기»를 한 줄에 하나씩** (Byanka: «이야기도 한줄 한줄 소메뉴가 있어야겠네»). 본편 «금하선», 특별 시나리오, 역사 전장이 저마다 한 줄이고, 누르면 그 목록이 바로 열린다.'},
+  {v:'v14.07', t:'**첫 화면 «전투»는 빠른 전투와 금하선 전역만 한 줄씩 크게** (Byanka: «미션만들기랑 불러오기는 주요 컨텐트가 아니니 기록, 보상에 넣고 빠른 전투 한줄 크게, 금하선 전역 한줄 크게 해»). 미션 만들기 · 불러오기는 «기록 · 보상» 묶음으로 옮겼다.'},
+  {v:'v14.06', t:'**첫 화면 시작 단추를 원래 주 단추 색으로** (Byanka: «자주색이 하이라이트 색이었나.. 이상하네..»). 이어하기 · 금하선 전역 · 빠른 전투는 먹으로 채우고 왼쪽에 강조색 띠 하나만 둔다 — v7.21 «먹 위주에 마젠타 한 점» 그대로. 펴진 묶음의 제목 줄은 옅은 바탕이다.'},
+  {v:'v14.05', t:'**첫 화면 묶음의 위아래가 보이게** (Byanka: «접혔는지 펴졌는지 이게 그 접힌것의 하부에 있는 메뉴인지 위계가 안느껴져»). 펴진 묶음은 제목부터 안쪽 단추까지 한 상자로 감싸고, 제목 줄은 검게 채우고, 안쪽 단추는 옅은 바탕에 들여서 작게 둔다. 접힌 묶음은 줄 하나다. «이어하기»는 강조색이다.'},
+  {v:'v14.04', t:'**리더보드와 전표 상점을 «기록 · 보상» 묶음에 넣는다** (Byanka: «전표상점 리더보드도 메인 화면에는 안뜨게하자. 어디에 넣어»). 첫 화면은 «이야기», «전투», «배우기», «기록 · 보상» 네 묶음이다. 결과 화면의 리더보드 단추는 그대로다.'},
   {v:'v14.03', t:'**금하선 전역 · 빠른 전투 단추가 디자인마다 있는 강조색을 따른다** (Byanka: «색이 저게 맞나? 테마별 하이라이트 색이 있을건데»). 디자인을 바꾸면 두 단추 색도 같이 바뀐다.'},
   {v:'v14.02', t:'**금하선 전역 · 빠른 전투 단추를 색으로 채운다** (Byanka: «빠른전투와 금하선전역을 누르도록 색을칠해서 표시»). 두 단추가 바로 보이게 «전투»는 처음부터 펴져 있다.'},
   {v:'v14.01', t:'**첫 화면을 셋으로 묶는다** (Byanka: «메뉴버튼 너무많은데 묶는게 나을것같고»). 이야기(본편 · 외전), 전투(금하선 전역 · 빠른 전투 · 사용자 미션), 배우기(튜토리얼 · 교재). 누르면 그 자리에서 펴지고 한 번에 하나만 편다. 이어 하던 판은 맨 위에 그대로 있다. 전표 상점은 리더보드 줄로 옮겼다. **«작전 전역»을 «금하선 전역»으로 부른다** (Byanka «그러지») — 이름만 바뀌고 하던 전역은 그대로 이어진다.'},
@@ -122591,7 +122601,7 @@ html[data-main="2"] #splash .sp-more>summary:hover{background:rgba(28,26,21,.045
 #splash #titleLinks{display:flex;flex-direction:row;flex-wrap:nowrap;gap:7px;margin-top:14px!important;padding-top:14px;border-top:1px solid var(--steel)}
 #splash #titleLinks>.btn{flex:1 1 auto;min-width:0;justify-content:center;text-align:center;min-height:46px;font-size:15px}
 html[data-main="2"] #splash #titleLinks{border-top-color:var(--ms-rule)}
-#splash.sp-q #titleLinks{display:none}
+#splash.sp-q #titleLinks,#splash #titleLinks[hidden]{display:none}
 #splash #spMain .btn,#splash #titleLinks .btn{margin-top:0!important}   /* 폰에서만 단추 위 6px 가 더 붙어 줄 사이가 들쭉날쭉했다 */
 #splash .sp-more>summary::-webkit-details-marker{display:none}
 #splash .sp-more>summary::after{content:'▸';flex:none}
@@ -122600,15 +122610,23 @@ html[data-main="2"] #splash #titleLinks{border-top-color:var(--ms-rule)}
 #splash .sp-more>summary b{flex:none;font-weight:inherit}
 #splash .sp-more>summary .sp-in{flex:1;min-width:0;text-align:right;font-size:12px;font-weight:400;opacity:.72}
 #splash .sp-more[open]>summary .sp-in{visibility:hidden}
-/* v14.02 · 금하선 전역 · 빠른 전투를 채운다 (Byanka: «빠른전투와 금하선전역을 누르도록 색을칠해서 표시») — «이야기»는 테두리만
-   v14.03 · 새 녹색 말고 디자인마다 있는 강조색(--ms-acc)으로 (Byanka: «테마별 하이라이트 색이 있을건데»). 글자는 밝은 강조색 위에서만 먹 */
-html{--ms-accfg:#ffffff}
-html:is([data-design="tactical"],[data-design="instrument"],[data-design="crt"],[data-skin="nightred"],[data-skin="scope"]){--ms-accfg:#12110d}
-#splash #startDcamp.btn,#splash #startQuick.btn{background:var(--ms-acc)!important;border-color:var(--ms-acc)!important;color:var(--ms-accfg)!important;font-weight:700!important}
-#splash #startDcamp.btn:hover,#splash #startQuick.btn:hover{filter:brightness(1.1)}
 html[data-main="2"] #splash #spgStory #startCamp.btn.pri{background:transparent!important;color:var(--ms-ink)!important;border-color:var(--ms-rule)!important;padding:10px 12px;font-weight:600!important}
 #splash .sp-more-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}
 #splash .sp-more-grid>.btn[hidden]{display:none}
+/* ═══ v14.05 · 위계 — 묶음과 그 안의 것 (Byanka: «접혔는지 펴졌는지 이게 그 접힌것의 하부에 있는 메뉴인지 위계가 안느껴져») ═══
+   펴진 묶음은 제목부터 안쪽 단추까지 한 상자, 제목 줄은 옅은 먹 바탕, 안쪽 단추는 들여서 작게. 접힌 묶음은 줄 하나.
+   v14.06 · 바로 하는 단추(이어하기 · 금하선 전역 · 빠른 전투 — Byanka: «누르도록 색을칠해서 표시»)는 디자인마다 원래 주 단추 색(먹)에 왼쪽 강조 띠 하나.
+   강조색을 통째로 칠하지 않는다 — v7.21 «먹 위주에 마젠타 한 점» 그대로 (Byanka: «자주색이 하이라이트 색이었나.. 이상하네..»). (v14.05 까지) 단추는 강조색 채움 · 제목 줄은 검은 채움 */
+html[data-main="2"] #splash .sp-more[open]{border:1px solid var(--ms-ink);border-radius:2px}
+html[data-main="2"] #splash .sp-more[open]>summary,html[data-main="2"] #splash .sp-more[open]>summary:hover{background:color-mix(in srgb,var(--ms-ink) 11%,transparent);border-color:transparent transparent var(--ms-rule);border-radius:0;min-height:42px;font-weight:700}
+html[data-main="2"] #splash .sp-more[open]>.sp-more-grid{margin-top:0;padding:10px 10px 10px 22px;gap:6px}
+html[data-main="2"] #splash #spMain .sp-more-grid>.btn{min-height:40px;padding:8px 10px!important;font-size:13px!important}
+html[data-main="2"] #splash #spMain #startDcamp.btn,html[data-main="2"] #splash #spMain #startQuick.btn,html[data-main="2"] #splash #spMain #resumeRow>.btn{background:var(--ms-ink)!important;border-color:var(--ms-ink)!important;color:var(--ms-paper)!important;font-weight:700!important;box-shadow:inset 4px 0 0 var(--ms-acc)!important;padding-left:14px!important}
+html[data-main="2"] #splash #spMain #startDcamp.btn:hover,html[data-main="2"] #splash #spMain #startQuick.btn:hover,html[data-main="2"] #splash #spMain #resumeRow>.btn:hover{background:color-mix(in srgb,var(--ms-ink) 88%,#fff)!important}
+/* v14.07 · 전투의 둘은 한 줄씩 크게 */
+#splash #spgBattle>.sp-more-grid,#splash #spgStory>.sp-more-grid{grid-template-columns:1fr}
+html[data-main="2"] #splash #spMain #spgStory>.sp-more-grid>.btn{min-height:46px;font-size:14px!important;padding-left:14px!important}   /* v14.08 */
+html[data-main="2"] #splash #spMain #startQuick.btn,html[data-main="2"] #splash #spMain #startDcamp.btn{min-height:54px;font-size:16px!important;padding-left:16px!important}
 #splash .sp-qback{margin-bottom:8px}
 #splash.sp-q .ms-glabel{display:none!important}
 
@@ -122769,11 +122787,21 @@ html[data-density="dense"] .foe>summary{min-height:44px;padding:5px 10px}
     campRow.parentNode.insertBefore(main,campRow);
     if(resumeRow) main.appendChild(resumeRow);
     /* ═══ v14.01 · 셋으로 묶는다 — 이야기 · 전투 · 배우기 (Byanka: «메뉴버튼 너무많은데 묶는게 나을것같고») ═══
-       누르면 그 자리에서 펴지고 한 번에 하나만 편다. 이어 하던 판은 맨 위에 그대로. 전표 상점은 리더보드 줄로(183 placeShop), 작전 전역은 전투 묶음으로(같은 곳).
+       누르면 그 자리에서 펴지고 한 번에 하나만 편다. 이어 하던 판은 맨 위에 그대로. 작전 전역은 전투 묶음으로(183 placeShop).
+       v14.04 · 넷째 «기록 · 보상»에 리더보드와 전표 상점(Byanka: «전표상점 리더보드도 메인 화면에는 안뜨게하자. 어디에 넣어»).
+       v14.07 · 미션 만들기 · 불러오기도 «기록 · 보상»으로, 전투에는 빠른 전투와 금하선 전역만 한 줄씩 크게(Byanka: «미션만들기랑 불러오기는 주요 컨텐트가 아니니 기록, 보상에 넣고 빠른 전투 한줄 크게, 금하선 전역 한줄 크게 해»).
        (v14.00 까지) 본편 · 작전 전역 · 빠른 전투 · «외전 · 교재 · 사용자 미션» 접힌 칸(#spMore) · 튜토리얼 */
     const qb=document.createElement('button'); qb.id='startQuick'; qb.className='btn'; qb.textContent='빠른 전투';
+    /* v14.08 · «이야기»도 한 줄에 하나 — 본편과 묶음마다 한 줄(Byanka: «이야기도 한줄 한줄 소메뉴가 있어야겠네»). 누르면 그 묶음의 목록만 연다.
+       (v14.07 까지) «외전 · 특별 시나리오» 단추 하나가 두 묶음을 한 화면에 폈다 — #startSpec 은 숨겨 두고 손잡이만 남긴다 */
+    const story=[camp]; let bk=[];
+    try{ const M=window.CAMPAIGN.mainBook().id; bk=window.SCEN.books().filter(function(b){ return b.id!==M&&!b.hidden&&window.SCEN.inBook(b.id).length; }); }catch(e){ console.error('spBooks',e); }
+    bk.forEach(function(b){ const e=document.createElement('button'); e.type='button'; e.className='btn'; e.dataset.book=b.id; e.textContent=b.ko; e.onclick=function(){ window.UI.showSpecial(b.id); }; story.push(e); });
+    if(bk.length&&$('startSpec')) $('startSpec').hidden=true;
+    story.push('startSpec','startTest');
     const grps=[];
-    [['spgStory','이야기','본편 · 외전',[camp,'startSpec','startTest']],['spgBattle','전투','금하선 전역 · 빠른 전투 · 사용자 미션',[qb,'startMisMake','startMisLoad']],['spgLearn','배우기','튜토리얼 · 교재',[tut,'startMan','startDex']]].forEach(function(g){
+    [['spgStory','이야기',['본편'].concat(bk.length?bk.map(function(b){ return b.ko; }):['외전']).join(' · '),story],['spgBattle','전투','빠른 전투 · 금하선 전역',[qb]],['spgLearn','배우기','튜토리얼 · 교재',[tut,'startMan','startDex']],
+     ['spgLog','기록 · 보상','리더보드 · 전표 상점 · 사용자 미션',['startRank','startMisMake','startMisLoad']]].forEach(function(g){
       const d=document.createElement('details'); d.className='sp-more'; d.id=g[0]; d.innerHTML='<summary><b>'+g[1]+'</b><span class="sp-in">'+g[2]+'</span></summary>';
       const grid=document.createElement('div'); grid.className='sp-more-grid'; g[3].forEach(function(q){ const e=typeof q==='string'?$(q):q; if(e) grid.appendChild(e); });
       d.appendChild(grid); main.appendChild(d); grps.push(d);
@@ -124028,9 +124056,9 @@ function mount(){ if($('startDcamp')) return; const c=$('startCamp'); if(!c) ret
   /* v12.81 · 전표 상점은 본편 · 역사 전장 전표도 받으니 시작 화면에도 (Byanka «전표상점은 여기에 있는게 맞나?») */
   const t=document.createElement('button'); t.className='btn'; t.id='startShop'; t.textContent='전표 상점'; t.onclick=function(){ TK.open(); }; b.insertAdjacentElement('afterend',t); placeShop(); }
 /* v12.83 · 전표 상점은 «외전 · 교재 · 사용자 미션» 접힌 칸 안으로 (Byanka «전표상점 아래로 내리고») */
-/* v14.01 · 상점은 리더보드 줄 앞에, 작전 전역은 «전투» 묶음 맨 앞에. (v14.00 까지) #spMore 의 칸 안 */
+/* v14.01 · 작전 전역은 «전투» 묶음에(v14.07 부터 빠른 전투 아래). v14.04 · 상점은 «기록 · 보상» 묶음의 리더보드 뒤에. (v14.03 까지) 리더보드 줄 앞 · (v14.00 까지) #spMore 의 칸 안 */
 function placeShop(){ const t=$('startShop'), r=$('startRank'), d=$('startDcamp'), g=document.querySelector('#spgBattle .sp-more-grid'); if(!g) return;
-  if(t&&r&&t.parentNode!==r.parentNode) r.parentNode.insertBefore(t,r); if(d&&d.parentNode!==g) g.insertBefore(d,g.firstChild); }
+  if(t&&r&&t.parentNode!==r.parentNode) r.insertAdjacentElement('afterend',t); if(d&&d.parentNode!==g) g.appendChild(d); }
 window.__spPlace=placeShop;
 function boot(){ mount(); watch(); armStart(); armBgrp(); try{ TK.apply(); }catch(e){} }
 if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',boot); else boot();
