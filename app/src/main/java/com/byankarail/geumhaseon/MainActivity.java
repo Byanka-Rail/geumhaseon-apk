@@ -48,8 +48,8 @@ public class MainActivity extends Activity {
     private static final String CURRENT_HTML = "current.html";
     private static final String BACKUP_HTML = "backup.html";
 
-    private static final int BUNDLED_BUILD = 140000;
-    private static final String BUNDLED_VERSION = "14.00";
+    private static final int BUNDLED_BUILD = 140300;
+    private static final String BUNDLED_VERSION = "14.03";
 
     private static final String RAW_BASE =
             "https://raw.githubusercontent.com/Byanka-Rail/geumhaseon-apk/main/";
